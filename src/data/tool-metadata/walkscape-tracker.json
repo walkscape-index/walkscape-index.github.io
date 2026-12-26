@@ -1,0 +1,26 @@
+{
+  "title": "WalkScape Tracker",
+  "description": "Rankings, gains and history of WalkScape characters, from the game's public data.",
+  "category": "tools",
+  "url": "https://walkscapetracker.com/",
+  "tags": [
+    "Dashboard",
+    "Map",
+    "Wiki"
+  ],
+  "date-added": "2026-12-26",
+  "slug": "walkscape-tracker",
+  "links": [
+    {
+      "title": "Live map 24/7 on YouTube",
+      "url": "https://www.youtube.com/@WalkscapeLive/live",
+      "icon": "youtube"
+    },
+    {
+      "title": "Live map 24/7 on Twitch",
+      "url": "https://www.twitch.tv/walkscapelive",
+      "icon": "web"
+    }
+  ],
+  "author": "Kyoro"
+}
