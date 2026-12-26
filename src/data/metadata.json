@@ -27,6 +27,11 @@
     "description": "WalkScape Database - Game database and tools for WalkScape",
     "ogImage": "https://walkscapedb.com/logo.jpg"
   },
+  "walkscape-tracker": {
+    "slug": "walkscape-tracker",
+    "title": "WalkScape Tracker",
+    "description": "Rankings, gains and history of WalkScape characters, from the game's public data."
+  },
   "wiki-offline": {
     "slug": "wiki-offline",
     "title": "Kiwix - Home",

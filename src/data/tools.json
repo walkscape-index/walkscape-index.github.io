@@ -87,6 +87,27 @@
           "slug": "database-hub"
         },
         {
+          "title": "WalkScape Tracker",
+          "body": "Live world map with every public player on it, plus rankings, gains, history, job board odds, a coins planner and a wiki. Available in 30 languages.",
+          "tags": ["Dashboard", "Map", "Wiki"],
+          "url": "https://walkscapetracker.com/",
+          "date-added": "2026-12-26",
+          "author": "Kyoro",
+          "slug": "walkscape-tracker",
+          "links": [
+            {
+              "title": "Live map 24/7 on YouTube",
+              "url": "https://www.youtube.com/@WalkscapeLive/live",
+              "icon": "youtube"
+            },
+            {
+              "title": "Live map 24/7 on Twitch",
+              "url": "https://www.twitch.tv/walkscapelive",
+              "icon": "web"
+            }
+          ]
+        },
+        {
           "title": "WalkScape Wiki Offline (Kiwix)",
           "body": "Offline access to the WalkScape wiki",
           "tags": ["Wiki", "Offline", "Mobile"],
